@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Projects\\ToDoList2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|E:\\Projects\\ToDoList2\\todolist2\\adddoneform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|solutionrelative:todolist2\\adddoneform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|e:\\projects\\todolist2\\todolist2\\doneform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|solutionrelative:todolist2\\doneform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|e:\\projects\\todolist2\\todolist2\\doneform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|solutionrelative:todolist2\\doneform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|E:\\Projects\\ToDoList2\\todolist2\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|solutionrelative:todolist2\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC9A1C47-1D01-46A3-929E-9FFB82B9191A}|ToDoDataAccessLayer\\ToDoDataAccessLayer.csproj|E:\\Projects\\ToDoList2\\tododataaccesslayer\\tododal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC9A1C47-1D01-46A3-929E-9FFB82B9191A}|ToDoDataAccessLayer\\ToDoDataAccessLayer.csproj|solutionrelative:tododataaccesslayer\\tododal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67706818-B96C-498A-9FB4-66310E1FC95C}|ToDoBussinessLayer\\ToDoBussinessLayer.csproj|E:\\Projects\\ToDoList2\\todobussinesslayer\\todobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67706818-B96C-498A-9FB4-66310E1FC95C}|ToDoBussinessLayer\\ToDoBussinessLayer.csproj|solutionrelative:todobussinesslayer\\todobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|E:\\Projects\\ToDoList2\\todolist2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|solutionrelative:todolist2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|E:\\Projects\\ToDoList2\\todolist2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|solutionrelative:todolist2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|e:\\projects\\todolist2\\todolist2\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B975BB-D9A0-4A78-BE0E-D06EB10CF0F6}|ToDoList2\\ToDoList2_PresentationLayer.csproj|solutionrelative:todolist2\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DoneForm.cs",
+              "DocumentMoniker": "E:\\Projects\\ToDoList2\\ToDoList2\\DoneForm.cs",
+              "RelativeDocumentMoniker": "ToDoList2\\DoneForm.cs",
+              "ToolTip": "E:\\Projects\\ToDoList2\\ToDoList2\\DoneForm.cs",
+              "RelativeToolTip": "ToDoList2\\DoneForm.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwBcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:53:08.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DoneForm.cs [Design]",
+              "DocumentMoniker": "E:\\Projects\\ToDoList2\\ToDoList2\\DoneForm.cs",
+              "RelativeDocumentMoniker": "ToDoList2\\DoneForm.cs",
+              "ToolTip": "E:\\Projects\\ToDoList2\\ToDoList2\\DoneForm.cs [Design]",
+              "RelativeToolTip": "ToDoList2\\DoneForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:53:06.354Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddForm.cs",
+              "DocumentMoniker": "E:\\Projects\\ToDoList2\\ToDoList2\\AddForm.cs",
+              "RelativeDocumentMoniker": "ToDoList2\\AddForm.cs",
+              "ToolTip": "E:\\Projects\\ToDoList2\\ToDoList2\\AddForm.cs",
+              "RelativeToolTip": "ToDoList2\\AddForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:47:52.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddForm.cs [Design]",
+              "DocumentMoniker": "E:\\Projects\\ToDoList2\\ToDoList2\\AddForm.cs",
+              "RelativeDocumentMoniker": "ToDoList2\\AddForm.cs",
+              "ToolTip": "E:\\Projects\\ToDoList2\\ToDoList2\\AddForm.cs [Design]",
+              "RelativeToolTip": "ToDoList2\\AddForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:47:49.779Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ToDoDAL.cs",
+              "DocumentMoniker": "E:\\Projects\\ToDoList2\\ToDoDataAccessLayer\\ToDoDAL.cs",
+              "RelativeDocumentMoniker": "ToDoDataAccessLayer\\ToDoDAL.cs",
+              "ToolTip": "E:\\Projects\\ToDoList2\\ToDoDataAccessLayer\\ToDoDAL.cs",
+              "RelativeToolTip": "ToDoDataAccessLayer\\ToDoDAL.cs",
+              "ViewState": "AgIAAGwBAAAAAAAAAAAIwGcCAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T05:20:07.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddDoneForm.cs",
+              "DocumentMoniker": "E:\\Projects\\ToDoList2\\ToDoList2\\AddDoneForm.cs",
+              "RelativeDocumentMoniker": "ToDoList2\\AddDoneForm.cs",
+              "ToolTip": "E:\\Projects\\ToDoList2\\ToDoList2\\AddDoneForm.cs",
+              "RelativeToolTip": "ToDoList2\\AddDoneForm.cs",
+              "ViewState": "AgIAABoAAACgzszMzEwowB0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:15:38.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ToDoBLL.cs",
+              "DocumentMoniker": "E:\\Projects\\ToDoList2\\ToDoBussinessLayer\\ToDoBLL.cs",
+              "RelativeDocumentMoniker": "ToDoBussinessLayer\\ToDoBLL.cs",
+              "ToolTip": "E:\\Projects\\ToDoList2\\ToDoBussinessLayer\\ToDoBLL.cs",
+              "RelativeToolTip": "ToDoBussinessLayer\\ToDoBLL.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAIwFkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T06:40:29.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\Projects\\ToDoList2\\ToDoList2\\Form1.cs",
+              "RelativeDocumentMoniker": "ToDoList2\\Form1.cs",
+              "ToolTip": "E:\\Projects\\ToDoList2\\ToDoList2\\Form1.cs [Design]",
+              "RelativeToolTip": "ToDoList2\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T11:23:52.489Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\Projects\\ToDoList2\\ToDoList2\\Form1.cs",
+              "RelativeDocumentMoniker": "ToDoList2\\Form1.cs",
+              "ToolTip": "E:\\Projects\\ToDoList2\\ToDoList2\\Form1.cs",
+              "RelativeToolTip": "ToDoList2\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T05:19:44.053Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

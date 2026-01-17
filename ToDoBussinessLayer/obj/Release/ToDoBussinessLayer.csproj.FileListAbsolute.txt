@@ -1,0 +1,9 @@
+E:\Projects\ToDoList2\ToDoBussinessLayer\bin\Release\ToDoBussinessLayer.dll
+E:\Projects\ToDoList2\ToDoBussinessLayer\bin\Release\ToDoBussinessLayer.pdb
+E:\Projects\ToDoList2\ToDoBussinessLayer\bin\Release\ToDoDataAccessLayer.dll
+E:\Projects\ToDoList2\ToDoBussinessLayer\bin\Release\ToDoDataAccessLayer.pdb
+E:\Projects\ToDoList2\ToDoBussinessLayer\obj\Release\ToDoBussinessLayer.csproj.AssemblyReference.cache
+E:\Projects\ToDoList2\ToDoBussinessLayer\obj\Release\ToDoBussinessLayer.csproj.CoreCompileInputs.cache
+E:\Projects\ToDoList2\ToDoBussinessLayer\obj\Release\ToDoBuss.97F72E9E.Up2Date
+E:\Projects\ToDoList2\ToDoBussinessLayer\obj\Release\ToDoBussinessLayer.dll
+E:\Projects\ToDoList2\ToDoBussinessLayer\obj\Release\ToDoBussinessLayer.pdb

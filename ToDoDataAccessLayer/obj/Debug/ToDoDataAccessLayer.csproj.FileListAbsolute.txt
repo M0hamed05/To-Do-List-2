@@ -1,0 +1,6 @@
+E:\Projects\ToDoList2\ToDoDataAccessLayer\obj\Debug\ToDoDataAccessLayer.csproj.AssemblyReference.cache
+E:\Projects\ToDoList2\ToDoDataAccessLayer\obj\Debug\ToDoDataAccessLayer.csproj.CoreCompileInputs.cache
+E:\Projects\ToDoList2\ToDoDataAccessLayer\bin\Debug\ToDoDataAccessLayer.dll
+E:\Projects\ToDoList2\ToDoDataAccessLayer\bin\Debug\ToDoDataAccessLayer.pdb
+E:\Projects\ToDoList2\ToDoDataAccessLayer\obj\Debug\ToDoDataAccessLayer.dll
+E:\Projects\ToDoList2\ToDoDataAccessLayer\obj\Debug\ToDoDataAccessLayer.pdb

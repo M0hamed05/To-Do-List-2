@@ -1,0 +1,17 @@
+E:\Projects\ToDoList2\ToDoList2\bin\Debug\ToDoList2.exe.config
+E:\Projects\ToDoList2\ToDoList2\bin\Debug\ToDoList2.exe
+E:\Projects\ToDoList2\ToDoList2\bin\Debug\ToDoList2.pdb
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.csproj.AssemblyReference.cache
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.Properties.Resources.resources
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.csproj.GenerateResource.cache
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.csproj.CoreCompileInputs.cache
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.exe
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.pdb
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.exe.config
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.todoform.resources
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.AddForm.resources
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.EditForm.resources
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.DeleteForm.resources
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.DoneForm.resources
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.AddDoneForm.resources
+E:\Projects\ToDoList2\ToDoList2\obj\Debug\ToDoList2.DeleteDoneForm.resources
