@@ -25,7 +25,7 @@
 * **Architecture:** 3-Tier Architecture (Presentation, Business Layer, and Data Access Layers).
 * **Language:** C#.
 * **Framework:** .NET Framework.
-* **Database:** Microsoft SQL Server using **ADO.NET** for robust connectivity.
+* **Database:** Microsoft SQL Server using **ADO.NET** for Data connectivity.
 
 
 ## Note
